@@ -47,7 +47,7 @@ Prior to software engineering, I found myself to be a self-taught designer. I wa
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lathoiful&show_icons=true&theme=transparent)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lathoiful&layout=compact&theme=transparent)
-![GitHub Streak](https://streak-stats.demolab.com?user=lathoiful&theme=transparent)
+![GitHub Streak](https://streak-stats.demolab.com?user=lathoiful)
 
 <br />
 
