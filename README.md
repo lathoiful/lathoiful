@@ -1,57 +1,57 @@
-# Hi, I'm Ikhsan 👋
+# Hi, I'm Lathoiful 👋
 
-_[Frontend developer / Self-taught web designer / React.js enthusiast]_
+_Frontend Developer • Self-taught Web Designer • React & Next.js Enthusiast_
 
-`I create something with ⚡ JavaScript + 🧁 CSS.`
+`I build clean, thoughtful interfaces using ⚡ JavaScript & 🧁 CSS.`
 
-Prior to software engineering, I found myself to be a self-taught designer. I was freelancing as a finished artist and, over the course, begin designing for product labels and websites back then. That's why as a developer, I tend to love carefully designed websites and apps more.
+Before diving into software engineering, I started as a self-taught designer and worked as a freelance finishing artist, creating product labels and website designs.  
+That background shapes how I code today — with a strong focus on **visual clarity, usability, and well-crafted UI**.
 
-- 🚀 I’m currently building [my GitHub page](http://lathoiful.github.io/).
-- 👨‍🚀 I’m passionate about web development.
-- 🔭 I'm interested towards web a11y.
+- 🚀 Currently building my personal site: [lathoiful.github.io](http://lathoiful.github.io/)
+- 👨‍🚀 Passionate about modern web development
+- 🔭 Interested in web accessibility (a11y)
 
 <br/>
 
-## My Stack
+## 🧰 Tech Stack
 
 [![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)]
 [![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)]
 [![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)]
-[![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)]
-[![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white)]
-[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)]
 [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)]
+[![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)]
+[![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)]
+[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)]
 
 <br/>
 
-## 💻 My Skills (Visual Bar)
+## 💻 Skills Snapshot
 
-**JavaScript** ▮▮▮▮▮▮▮▮▯▯ 80%  
-**TypeScript** ▮▮▮▮▮▮▮▯▯▯ 70%  
-**React** ▮▮▮▮▮▮▮▮▯▯ 80%  
-**Next.js** ▮▮▮▮▮▮▮▯▯▯ 70%  
-**CSS** ▮▮▮▮▮▮▯▯▯▯ 60%  
-**TailwindCSS** ▮▮▮▮▮▮▯▯▯▯ 60%
+- **JavaScript** ▮▮▮▮▮▮▮▮▯▯  
+- **TypeScript** ▮▮▮▮▮▮▮▯▯▯  
+- **React** ▮▮▮▮▮▮▮▮▯▯  
+- **Next.js** ▮▮▮▮▮▮▮▯▯▯  
+- **CSS / Tailwind** ▮▮▮▮▮▮▯▯▯▯  
 
 <br/>
 
 ## 🚀 Featured Projects
 
-- **Gesture Volume Control** - Control volume with hand gestures  
-- **IoT Hydroponics Dashboard** - Real-time nutrient monitoring  
-- **Next.js School Memories** - Web app for school memories  
+- **Gesture Volume Control** — Control system volume using hand gestures  
+- **IoT Hydroponics Dashboard** — Real-time nutrient monitoring system  
+- **Next.js School Memories** — A web app for documenting school moments  
 
 <br/>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lathoiful&show_icons=true&theme=transparent)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lathoiful&layout=compact&theme=transparent)
 ![GitHub Streak](https://streak-stats.demolab.com?user=lathoiful)
 
-<br />
+<br/>
 
-## 📫 Connect with Me
+## 📫 Connect With Me
 
 <a href="https://twitter.com/lathoiful"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white"></a>
 <a href="https://t.me/lathoiful"><img src="https://img.shields.io/badge/Telegram-0088CC?style=flat-square&logo=telegram&logoColor=white"></a>
@@ -61,4 +61,4 @@ Prior to software engineering, I found myself to be a self-taught designer. I wa
 
 <br/>
 
-*"Precision, clarity, and creativity define the quality of my work."*
+> _Precision, clarity, and creativity define the quality of my work._
