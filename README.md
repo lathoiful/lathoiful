@@ -37,12 +37,12 @@
 ---
 
 ### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://img.shields.io/github/languages/top/lathoiful?style=flat" />
-</p>
-
 <p align="center">
-  <img src="https://img.shields.io/github/followers/lathoiful?label=Followers&style=flat" />
-  <img src="https://img.shields.io/github/stars/lathoiful?label=Stars&style=flat" />
+  <a href="https://gist.github.com/bokub/1cc900d92b9acc15786d7553b46a2cdf">
+    <img src="https://raw.githubusercontent.com/bokub/github-stats-box/images/screenshot.png" alt="GitHub Stats Box - lathoiful">
+  </a>
+  <h3 align="center">github-stats-box</h3>
+  <p align="center">
+    ⚡️📌 Automatically update a pinned gist with GitHub stats for <b>lathoiful</b>
+  </p>
 </p>
