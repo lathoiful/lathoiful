@@ -37,14 +37,12 @@
 ---
 
 ### 📊 GitHub Stats
+
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lathoiful&show_icons=true&layout=compact" />
+  <img src="https://img.shields.io/github/languages/top/lathoiful?style=flat" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lathoiful&show_icons=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lathoiful" />
+  <img src="https://img.shields.io/github/followers/lathoiful?label=Followers&style=flat" />
+  <img src="https://img.shields.io/github/stars/lathoiful?label=Stars&style=flat" />
 </p>
