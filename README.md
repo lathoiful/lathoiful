@@ -37,5 +37,4 @@
 ---
 
 ### 📊 GitHub Stats
-![](https://raw.githubusercontent.com/lathoiful/github-stats/master/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/lathoiful/github-stats/master/generated/overview.svg#gh-light-mode-only)
+[![lathoiful GitHub stats](https://github-readme-stats.vercel.app/api?username=lathoiful)](https://github.com/anuraghazra/github-readme-stats)
