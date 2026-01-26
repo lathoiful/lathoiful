@@ -6,7 +6,8 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=lathoiful&show_icons=true&cache_seconds=1800" alt="GitHub Stats" />
+  <img src="https://img.shields.io/github/followers/lathoiful?label=Followers&style=flat" />
+  <img src="https://img.shields.io/github/stars/lathoiful?label=Stars&style=flat" />
 </p>
 
 ---
