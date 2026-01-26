@@ -6,9 +6,7 @@
 </p>
 
 <p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=lathoiful&theme=onedark&margin-w=10" alt="lathoiful" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=lathoiful&show_icons=true&cache_seconds=1800" alt="GitHub Stats" />
 </p>
 
 ---
